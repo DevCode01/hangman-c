@@ -12,3 +12,4 @@ $(TARGET): hangman.c
 
 clean:
 	rm -f $(TARGET)
+
